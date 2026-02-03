@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine? 💌</title>
+<style>
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial;
+  background:linear-gradient(120deg, #ff9a9e, #fad0c4);
+}
+.box{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+button{
+  padding:12px 25px;
+  font-size:18px;
+  margin:10px;
+  cursor:pointer;
+  border:none;
+  border-radius:10px;
+  transition:0.3s;
+}
+button:hover{
+  transform:scale(1.1);
+}
+#yes{
+  background-color:#ff6b81;
+  color:white;
+}
+#no{
+  background-color:#74b9ff;
+  color:white;
+  position:absolute;
+}
+h2{
+  font-size:24px;
+  margin-bottom:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Hey cutie 😘,<br>Will you be my Valentine? 💖🌹</h2>
+  <button id="yes" onclick="yes()">Yes 😍💌</button>
+  <button id="no" onmouseover="move()">No 🙃</button>
+</div>
+
+<script>
+function yes(){
+  alert("Yayyy! ❤️ I knew it 😘\nCan't wait to celebrate together! 🌹💖");
+}
+function move(){
+  let x = Math.random() * (window.innerWidth - 120);
+  let y = Math.random() * (window.innerHeight - 60);
+  document.getElementById("no").style.left = x + "px";
+  document.getElementById("no").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
